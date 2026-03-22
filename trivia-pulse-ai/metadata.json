@@ -1,0 +1,7 @@
+{
+  "name": "Trivia Pulse AI",
+  "description": "A high-stakes trivia game featuring a dynamic AI host powered by Gemini Live and Search Grounding.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
